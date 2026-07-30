@@ -16,8 +16,4 @@ module.exports = router;
 
 
 
-// router.route("/create").post(userAuth,createProduct);
-// router.route("/create").post((req, res, next) => {
-//     console.log("Inside Product Route");
-//     next();}, userAuth, createProduct);
 

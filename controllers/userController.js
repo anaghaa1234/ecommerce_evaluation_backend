@@ -116,5 +116,18 @@ exports.updateUserCredentials = async (req, res) => {
 
     }
 }
+exports.dashboard = async (req, res) => {
+
+    const user = await User.findById(req.user.id);
+
+    res.json({
+
+        success: true,
+
+        user
+
+    });
+
+};
 
 
