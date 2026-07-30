@@ -26,7 +26,7 @@ const productRoutes = require("./routes/productRoutes");
 const orderRoutes = require("./routes/orderRoutes");
 
 app.use("/api/v1/user", userRoutes);
-app.use("/api/v1/user", orderRoutes);
+app.use("/api/v1/order", orderRoutes);
 app.use("/api/v1/product", productRoutes);
 
 app.use((err, req, res, next) => {

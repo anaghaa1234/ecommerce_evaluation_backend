@@ -1,6 +1,5 @@
 const { log } = require ("console");
 const Product = require("../models/Product"); 
-const product = require("../models/Product");
 
 exports.createProduct = async (req, res)=> {
     try {
@@ -18,7 +17,7 @@ exports.createProduct = async (req, res)=> {
             });
         }
 
-        const product = await product.create({
+        const product = await Product.create({
             productName,
             description,
             price,
@@ -54,7 +53,7 @@ exports.getAllProducts = async (req, res) => {
 
         res.status(200).json({
             success: true,
-            products
+            Products
         });
     } catch (error) {
         res.status(500).json({
